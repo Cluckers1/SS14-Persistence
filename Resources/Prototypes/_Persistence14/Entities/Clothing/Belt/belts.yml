@@ -75,3 +75,29 @@
   - type: Storage
     grid:
     - 0,0,9,1
+
+
+- type: entity
+  parent: ClothingBeltBase
+  id: ClothingBeltHardsuit
+  name: TEST
+  description: TESTING
+  components:
+  - type: PressureProtection
+    highPressureMultiplier: 0.6
+    lowPressureMultiplier: 1000
+  - type: PowerCellSlot
+    cellSlotId: cell_slot
+  - type: ContainerContainer
+    containers:
+      cell_slot: !type:ContainerSlot
+  - type: ItemSlots
+    slots:
+      cell_slot:
+        name: power-cell-slot-component-slot-name-default
+        startingItem: PowerCellMedium
+  - type: Sprite
+    sprite: _Persistence14/Clothing/Belt/ce.rsi
+  - type: Clothing
+    sprite: _Persistence14/Clothing/Belt/ce.rsi
+    shader: SelectionOutline
