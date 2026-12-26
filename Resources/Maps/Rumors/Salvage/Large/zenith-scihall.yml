@@ -4,7 +4,7 @@ meta:
   engineVersion: 295.0.5
   forkId: ""
   forkVersion: ""
-  time: 12/26/2026 00:46:56
+  time: 12/26/2026 15:15:54
   entityCount: 2425
 maps: []
 grids:
@@ -5749,7 +5749,7 @@ entities:
       pos: 28.5,-25.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1849.2991
+      secondsUntilStateChange: -1883.5898
     - type: Firelock
       emergencyCloseCooldown: 105.3665633
     - type: DeviceNetwork
@@ -5763,7 +5763,7 @@ entities:
       pos: 28.5,-26.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1850.199
+      secondsUntilStateChange: -1884.4897
     - type: Firelock
       emergencyCloseCooldown: 104.4665641
     - type: DeviceNetwork
@@ -5777,7 +5777,7 @@ entities:
       pos: 28.5,-27.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1850.599
+      secondsUntilStateChange: -1884.8898
     - type: Firelock
       emergencyCloseCooldown: 104.0665646
     - type: DeviceNetwork
@@ -5791,7 +5791,7 @@ entities:
       pos: 10.5,-25.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1854.499
+      secondsUntilStateChange: -1888.7898
     - type: Firelock
       emergencyCloseCooldown: 100.1665685
     - type: DeviceNetwork
@@ -5805,7 +5805,7 @@ entities:
       pos: 10.5,-26.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1853.9657
+      secondsUntilStateChange: -1888.2565
     - type: Firelock
       emergencyCloseCooldown: 100.6999012
     - type: DeviceNetwork
@@ -5819,7 +5819,7 @@ entities:
       pos: 10.5,-27.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1853.1656
+      secondsUntilStateChange: -1887.4564
     - type: Firelock
       emergencyCloseCooldown: 101.4999005
     - type: DeviceNetwork
@@ -5833,7 +5833,7 @@ entities:
       pos: 2.5,-18.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1868.999
+      secondsUntilStateChange: -1903.2898
     - type: Firelock
       emergencyCloseCooldown: 85.666583
     - type: DeviceNetwork
@@ -5847,7 +5847,7 @@ entities:
       pos: 1.5,-18.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1869.7656
+      secondsUntilStateChange: -1904.0564
     - type: Firelock
       emergencyCloseCooldown: 84.8999171
     - type: DeviceNetwork
@@ -5861,7 +5861,7 @@ entities:
       pos: 3.5,-18.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1868.399
+      secondsUntilStateChange: -1902.6898
     - type: Firelock
       emergencyCloseCooldown: 86.2665824
     - type: DeviceNetwork
@@ -5875,7 +5875,7 @@ entities:
       pos: 1.5,-0.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1874.499
+      secondsUntilStateChange: -1908.7898
     - type: Firelock
       emergencyCloseCooldown: 80.1665885
     - type: DeviceNetwork
@@ -5889,7 +5889,7 @@ entities:
       pos: 2.5,-0.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1873.499
+      secondsUntilStateChange: -1907.7898
     - type: Firelock
       emergencyCloseCooldown: 81.1665875
     - type: DeviceNetwork
@@ -5903,7 +5903,7 @@ entities:
       pos: 3.5,-0.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1872.5657
+      secondsUntilStateChange: -1906.8564
     - type: Firelock
       emergencyCloseCooldown: 82.0999199
     - type: DeviceNetwork
@@ -5918,7 +5918,7 @@ entities:
       pos: 1.5,-21.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1938.32
+      secondsUntilStateChange: -1972.6107
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 19F5-F7A4
@@ -5931,7 +5931,7 @@ entities:
       pos: 2.5,-21.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1937.8866
+      secondsUntilStateChange: -1972.1774
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 7B34-BE86
@@ -5944,7 +5944,7 @@ entities:
       pos: 3.5,-21.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1935.9532
+      secondsUntilStateChange: -1970.244
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 1800-511A
@@ -5958,7 +5958,7 @@ entities:
       pos: 34.5,-28.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1847.4657
+      secondsUntilStateChange: -1881.7565
     - type: Firelock
       emergencyCloseCooldown: 107.1998948
     - type: DeviceNetwork
@@ -5972,7 +5972,7 @@ entities:
       pos: 34.5,-29.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1847.8657
+      secondsUntilStateChange: -1882.1565
     - type: Firelock
       emergencyCloseCooldown: 106.7998952
     - type: DeviceNetwork
@@ -6004,7 +6004,7 @@ entities:
       pos: 30.5,-19.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1844.399
+      secondsUntilStateChange: -1878.6898
     - type: Firelock
       emergencyCloseCooldown: 110.2665584
     - type: DeviceNetwork
@@ -6018,7 +6018,7 @@ entities:
       pos: 31.5,-19.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1843.7991
+      secondsUntilStateChange: -1878.0898
     - type: Firelock
       emergencyCloseCooldown: 110.8665578
     - type: DeviceNetwork
@@ -6032,7 +6032,7 @@ entities:
       pos: 32.5,-19.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1842.999
+      secondsUntilStateChange: -1877.2898
     - type: Firelock
       emergencyCloseCooldown: 111.666557
     - type: DeviceNetwork
@@ -6046,7 +6046,7 @@ entities:
       pos: 7.5,-25.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1934.7866
+      secondsUntilStateChange: -1969.0774
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 1885-2256
@@ -6060,7 +6060,7 @@ entities:
       pos: 7.5,-26.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1934.3866
+      secondsUntilStateChange: -1968.6774
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 7039-9874
@@ -6074,7 +6074,7 @@ entities:
       pos: 7.5,-27.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -1933.7866
+      secondsUntilStateChange: -1968.0774
     - type: DeviceNetwork
       receiveFrequency: 1621
       address: 25FF-0350
@@ -13449,7 +13449,7 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 33.5,-19.5
-- proto: SubstationBasic
+- proto: SubstationBasicEmpty
   entities:
   - uid: 2171
     components:
@@ -14477,178 +14477,178 @@ entities:
     - type: Transform
       parent: 1
       pos: 39.5,-13.5
-  - uid: 2425
+  - uid: 2362
     components:
     - type: Transform
       parent: 1
       pos: 0.5,-18.5
 - proto: WallSolid
   entities:
-  - uid: 2362
-    components:
-    - type: Transform
-      parent: 1
-      pos: 37.5,-31.5
   - uid: 2363
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-32.5
+      pos: 37.5,-31.5
   - uid: 2364
     components:
     - type: Transform
       parent: 1
-      pos: 38.5,-32.5
+      pos: 37.5,-32.5
   - uid: 2365
     components:
     - type: Transform
       parent: 1
-      pos: 41.5,-28.5
+      pos: 38.5,-32.5
   - uid: 2366
     components:
     - type: Transform
       parent: 1
-      pos: 34.5,-24.5
+      pos: 41.5,-28.5
   - uid: 2367
     components:
     - type: Transform
       parent: 1
-      pos: 36.5,-24.5
+      pos: 34.5,-24.5
   - uid: 2368
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-24.5
+      pos: 36.5,-24.5
   - uid: 2369
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-22.5
+      pos: 37.5,-24.5
   - uid: 2370
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-21.5
+      pos: 37.5,-22.5
   - uid: 2371
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-20.5
+      pos: 37.5,-21.5
   - uid: 2372
     components:
     - type: Transform
       parent: 1
-      pos: 38.5,-24.5
+      pos: 37.5,-20.5
   - uid: 2373
     components:
     - type: Transform
       parent: 1
-      pos: 40.5,-24.5
+      pos: 38.5,-24.5
   - uid: 2374
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-26.5
+      pos: 40.5,-24.5
   - uid: 2375
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-27.5
+      pos: 37.5,-26.5
   - uid: 2376
     components:
     - type: Transform
       parent: 1
-      pos: 37.5,-28.5
+      pos: 37.5,-27.5
   - uid: 2377
     components:
     - type: Transform
       parent: 1
-      pos: 7.5,-19.5
+      pos: 37.5,-28.5
   - uid: 2378
     components:
     - type: Transform
       parent: 1
-      pos: 10.5,-19.5
+      pos: 7.5,-19.5
   - uid: 2379
     components:
     - type: Transform
       parent: 1
-      pos: 11.5,-19.5
+      pos: 10.5,-19.5
   - uid: 2380
     components:
     - type: Transform
       parent: 1
-      pos: 12.5,-19.5
+      pos: 11.5,-19.5
   - uid: 2381
     components:
     - type: Transform
       parent: 1
-      pos: 14.5,-19.5
+      pos: 12.5,-19.5
   - uid: 2382
     components:
     - type: Transform
       parent: 1
-      pos: 15.5,-19.5
+      pos: 14.5,-19.5
   - uid: 2383
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-19.5
+      pos: 15.5,-19.5
   - uid: 2384
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-18.5
+      pos: 16.5,-19.5
   - uid: 2385
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-17.5
+      pos: 16.5,-18.5
   - uid: 2386
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-16.5
+      pos: 16.5,-17.5
   - uid: 2387
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-15.5
+      pos: 16.5,-16.5
   - uid: 2388
     components:
     - type: Transform
       parent: 1
-      pos: 16.5,-14.5
+      pos: 16.5,-15.5
   - uid: 2389
     components:
     - type: Transform
       parent: 1
-      pos: 9.5,-0.5
+      pos: 16.5,-14.5
   - uid: 2390
+    components:
+    - type: Transform
+      parent: 1
+      pos: 9.5,-0.5
+  - uid: 2391
     components:
     - type: Transform
       parent: 1
       pos: 8.5,-0.5
 - proto: WallSolidRust
   entities:
-  - uid: 2391
-    components:
-    - type: Transform
-      parent: 1
-      pos: 37.5,-25.5
   - uid: 2392
     components:
     - type: Transform
       parent: 1
-      pos: 9.5,-19.5
+      pos: 37.5,-25.5
   - uid: 2393
+    components:
+    - type: Transform
+      parent: 1
+      pos: 9.5,-19.5
+  - uid: 2394
     components:
     - type: Transform
       parent: 1
       pos: 8.5,-19.5
 - proto: Windoor
   entities:
-  - uid: 2394
+  - uid: 2395
     components:
     - type: Transform
       parent: 1
@@ -14659,7 +14659,7 @@ entities:
       address: 375B-ABB7
     - type: Wires
       wireSeed: 941732018
-  - uid: 2395
+  - uid: 2396
     components:
     - type: Transform
       parent: 1
@@ -14670,7 +14670,7 @@ entities:
       address: 72AB-407E
     - type: Wires
       wireSeed: 1714904254
-  - uid: 2396
+  - uid: 2397
     components:
     - type: Transform
       parent: 1
@@ -14681,7 +14681,7 @@ entities:
       address: 43C5-C4F4
     - type: Wires
       wireSeed: 500089961
-  - uid: 2397
+  - uid: 2398
     components:
     - type: Transform
       parent: 1
@@ -14694,163 +14694,163 @@ entities:
       wireSeed: 648083519
 - proto: WoodenBench
   entities:
-  - uid: 2398
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 7.5,-10.5
   - uid: 2399
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 7.5,-11.5
+      pos: 7.5,-10.5
   - uid: 2400
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 7.5,-12.5
+      pos: 7.5,-11.5
   - uid: 2401
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 8.5,-12.5
+      pos: 7.5,-12.5
   - uid: 2402
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 8.5,-11.5
+      pos: 8.5,-12.5
   - uid: 2403
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 8.5,-10.5
+      pos: 8.5,-11.5
   - uid: 2404
     components:
     - type: Transform
       parent: 1
-      rot: 3.141592653589793 rad
-      pos: 7.5,-15.5
+      rot: 1.5707963267948966 rad
+      pos: 8.5,-10.5
   - uid: 2405
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 7.5,-16.5
+      pos: 7.5,-15.5
   - uid: 2406
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 7.5,-17.5
+      pos: 7.5,-16.5
   - uid: 2407
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 8.5,-15.5
+      pos: 7.5,-17.5
   - uid: 2408
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 8.5,-16.5
+      pos: 8.5,-15.5
   - uid: 2409
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 8.5,-17.5
+      pos: 8.5,-16.5
   - uid: 2410
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 10.5,-15.5
+      pos: 8.5,-17.5
   - uid: 2411
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 10.5,-16.5
+      pos: 10.5,-15.5
   - uid: 2412
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 10.5,-17.5
+      pos: 10.5,-16.5
   - uid: 2413
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 11.5,-15.5
+      pos: 10.5,-17.5
   - uid: 2414
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 11.5,-17.5
+      pos: 11.5,-15.5
   - uid: 2415
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 12.5,-15.5
+      pos: 11.5,-17.5
   - uid: 2416
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 12.5,-16.5
+      pos: 12.5,-15.5
   - uid: 2417
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 12.5,-17.5
+      pos: 12.5,-16.5
   - uid: 2418
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 11.5,-16.5
+      pos: 12.5,-17.5
   - uid: 2419
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 14.5,-15.5
+      pos: 11.5,-16.5
   - uid: 2420
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 14.5,-16.5
+      pos: 14.5,-15.5
   - uid: 2421
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 14.5,-17.5
+      pos: 14.5,-16.5
   - uid: 2422
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 15.5,-15.5
+      pos: 14.5,-17.5
   - uid: 2423
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: 15.5,-16.5
+      pos: 15.5,-15.5
   - uid: 2424
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 15.5,-16.5
+  - uid: 2425
     components:
     - type: Transform
       parent: 1
